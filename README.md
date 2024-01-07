@@ -28,6 +28,7 @@ Soy un consultor en ciberseguridad especializado en pentesting, apasionado por e
 ## Contáctame
 - [LinkedIn](https://www.linkedin.com/in/lucciano-campassi-252a18201/)
 - Correo electrónico: luccianocamp@outlook.com
+- CV:[curriculum vitae en PDF](CV.pdf)
 
 ## Estadísticas de GitHub
 ![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=D4rkDr4gon&show_icons=true)
