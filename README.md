@@ -52,7 +52,7 @@ I focus on defense: detection, incident response and digital forensics, backed b
 
 ## Certifications
 
-- Cisco CyberOps Associate
+- CyberOps Associate (Cisco Networking Academy)
 - One Identity: Identity Manager Technical Specialist
 - One Identity: Sales & Technical Presales Accreditation, Identity Manager and Safeguard
 - Cambridge ICE (advanced English)
